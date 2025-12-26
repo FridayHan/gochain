@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "height": 0,
+        "previousHash": "",
+        "merkleRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timestamp": 1766737103,
+        "hash": "ccfbe4e043e053b2c54bf82d49f6534211c4b1ead2c02ca9466bd1054a66fda5",
+        "nonce": 0,
+        "difficulty": 0
+      },
+      "txs": []
+    }
+  ]
+}

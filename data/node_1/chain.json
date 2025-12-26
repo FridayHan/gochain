@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "height": 0,
+        "previousHash": "",
+        "merkleRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timestamp": 1766737098,
+        "hash": "d97f677fa21fa4ff2076dade3b5fde47c17961c1c7361849f0c2b77a5c32812e",
+        "nonce": 0,
+        "difficulty": 0
+      },
+      "txs": []
+    },
+    {
+      "header": {
+        "height": 1,
+        "previousHash": "d97f677fa21fa4ff2076dade3b5fde47c17961c1c7361849f0c2b77a5c32812e",
+        "merkleRoot": "ea1e18bee2d7e438c68157259ca026afb35343eb7ed9e5f7d194647e9c876227",
+        "timestamp": 1766737203,
+        "hash": "0000a275f747c12a629360aa8230e0cdb9a94c06a9e2963539df32734e71b2d2",
+        "nonce": 449851,
+        "difficulty": 4
+      },
+      "txs": [
+        {
+          "from": "",
+          "to": "bada6888aa988b85ad0538b13cce1ba79dfbbc93",
+          "value": 10,
+          "timestamp": 1766737203,
+          "pubKey": "",
+          "hash": "ea1e18bee2d7e438c68157259ca026afb35343eb7ed9e5f7d194647e9c876227",
+          "isCoinbase": true
+        }
+      ]
+    }
+  ]
+}
